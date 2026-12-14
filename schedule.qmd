@@ -22,7 +22,7 @@ In this table you find the dates and contents of all classes.
 #| results: asis
 schedule |> arrange(Date) |> select(-c(Chart)) |>
   mutate(Slides = ifelse(!is.na(Slides),
-        glue('<a href="slides/{Slides}/" target = "_blank">
+        glue('<a href="slides/{Slides}" target = "_blank">
                {fontawesome::fa("display")}</a>'),
         glue('<font color="#e9ecef">{fontawesome::fa("display")}</font>')),
         Code = ifelse(!is.na(Code),

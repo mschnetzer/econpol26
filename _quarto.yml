@@ -1,5 +1,8 @@
 project:
   type: website
+  resources:
+    - slides/oenb_overview.pdf
+    - slides/oenb_data.pdf
   
 format:
   html:
